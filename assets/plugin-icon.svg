@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f8a45"/>
+      <stop offset="1" stop-color="#062b25"/>
+    </linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dff5e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <circle cx="214" cy="40" r="90" fill="#25d366" opacity=".18"/>
+  <g fill="#ffffff" opacity=".07">
+    <circle cx="30" cy="30" r="3"/><circle cx="60" cy="30" r="3"/><circle cx="30" cy="60" r="3"/><circle cx="60" cy="60" r="3"/>
+    <circle cx="196" cy="226" r="3"/><circle cx="226" cy="226" r="3"/><circle cx="196" cy="196" r="3"/><circle cx="226" cy="196" r="3"/>
+  </g>
+  <!-- chat bubble behind the shield -->
+  <path d="M150 58h62a14 14 0 0 1 14 14v34a14 14 0 0 1-14 14h-30l-18 16v-16h-14a14 14 0 0 1-14-14V72a14 14 0 0 1 14-14z" fill="#25d366"/>
+  <g fill="#ffffff"><circle cx="164" cy="89" r="5"/><circle cx="181" cy="89" r="5"/><circle cx="198" cy="89" r="5"/></g>
+  <!-- shield -->
+  <path d="M112 44 52 66v46c0 42 25.6 79 60 92 34.4-13 60-50 60-92V66z" fill="url(#sh)" stroke="#062b25" stroke-opacity=".15" stroke-width="2"/>
+  <path d="m84 124 20 20 40-42" fill="none" stroke="#0f8a45" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
